@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de Desejos</title>
+<style>
+  :root { --card:rgba(255,255,255,.10); --txt:#fdf8ff; --muted:#d9cdee; --accent:#ffd166; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--txt); min-height:100vh;
+         background:
+           radial-gradient(circle at 15% 10%, rgba(255,140,180,.35), transparent 45%),
+           radial-gradient(circle at 85% 85%, rgba(80,200,255,.30), transparent 50%),
+           linear-gradient(135deg, #3a1c71 0%, #5b2a86 45%, #1f4e8c 100%);
+         background-attachment: fixed; }
+  header { text-align:center; padding:40px 16px 16px; }
+  header h1 { margin:0; font-size:2rem; }
+  header p { color:var(--muted); margin:8px 0 0; }
+  ul { list-style:none; padding:16px; margin:0 auto; max-width:760px; display:flex; flex-direction:column; gap:14px; }
+  li a { display:flex; align-items:center; gap:18px; padding:14px; border-radius:16px; background:var(--card); backdrop-filter:blur(8px); box-shadow:0 6px 20px rgba(0,0,0,.18);
+         color:inherit; text-decoration:none; border:1px solid rgba(255,255,255,.15); transition:transform .15s, border-color .15s; }
+  li a:hover { transform:translateY(-2px); border-color:var(--accent); }
+  .thumb { flex:0 0 96px; height:96px; border-radius:12px; background:#fff; display:flex; align-items:center;
+           justify-content:center; overflow:hidden; font-size:48px; }
+  .thumb img { width:100%; height:100%; object-fit:contain; }
+  .info { flex:1; min-width:0; }
+  .info h2 { margin:0 0 6px; font-size:1.05rem; }
+  .info p { margin:0; color:var(--muted); font-size:.9rem; }
+  .loja { display:inline-block; margin-top:8px; font-size:.75rem; font-weight:600; padding:3px 10px; border-radius:999px; }
+  .ml { background:#ffe600; color:#2d3277; }
+  .shopee { background:#ee4d2d; color:#fff; }
+  .amazon { background:#232f3e; color:#ff9900; }
+  .panini { background:#e30613; color:#fff; }
+  .seta { flex:none; font-size:1.4rem; color:var(--accent); }
+  @media (max-width:520px) {
+    header { padding:28px 14px 8px; }
+    header h1 { font-size:1.6rem; }
+    ul { padding:12px; gap:12px; }
+    li a { gap:12px; padding:12px; }
+    .thumb { flex-basis:72px; height:72px; font-size:36px; }
+    .info h2 { font-size:.95rem; }
+    .info p { font-size:.82rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎁 Lista de Desejos</h1>
+  <p>Clique em um item para abrir a loja</p>
+</header>
+
+<ul>
+  <li><a href="https://www.mercadolivre.com.br/caneca-magica-fullmetal-alchemist-symbols/up/MLBU1413503413?pdp_filters=item_id%3AMLB2002063287" target="_blank" rel="noopener">
+    <div class="thumb" data-emoji="☕"><img referrerpolicy="no-referrer" src="https://cdn.leroymerlin.com.br/products/caneca_magica_fullmetal_alchemist_symbols_1569822183_756e_600x600.jpg" alt="Caneca Fullmetal Alchemist"></div>
+    <div class="info"><h2>Caneca Mágica Fullmetal Alchemist – Symbols</h2><p>Caneca que revela a estampa com bebida quente</p><span class="loja ml">Mercado Livre</span></div>
+    <span class="seta">›</span></a></li>
+
+  <li><a href="https://www.mercadolivre.com.br/caneca-gengar-haunter-e-gastly--da-nevoa-ao-pesadelo/up/MLBU4116019784?pdp_filters=item_id%3AMLB6976546410" target="_blank" rel="noopener">
+    <div class="thumb" data-emoji="👻"><img referrerpolicy="no-referrer" src="https://ecanecas.com.br/wp-content/uploads/2026/06/gengar001.jpg" alt="Caneca Gengar"></div>
+    <div class="info"><h2>Caneca Gengar, Haunter e Gastly – Da Névoa ao Pesadelo</h2><p>Caneca temática Pokémon</p><span class="loja ml">Mercado Livre</span></div>
+    <span class="seta">›</span></a></li>
+
+  <li><a href="https://www.mercadolivre.com.br/hunter-x-hunter-vol-34-togashi-yoshihiro-editora-jbc-capa-mole/p/MLB19231779?pdp_filters=item_id%3AMLB3680361177" target="_blank" rel="noopener">
+    <div class="thumb" data-emoji="📕"><img referrerpolicy="no-referrer" src="https://http2.mlstatic.com/D_NQ_NP_885284-MLU77447407931_072024-O.webp" alt="Hunter x Hunter vol. 34"></div>
+    <div class="info"><h2>Hunter x Hunter Vol. 34</h2><p>Yoshihiro Togashi · Editora JBC · capa mole</p><span class="loja ml">Mercado Livre</span></div>
+    <span class="seta">›</span></a></li>
+
+  <li><a href="https://www.mercadolivre.com.br/fullmetal-alchemist-especial-vol-10-arakawa-hiromu-editora-jbc-capa-mole/p/MLB19227878?pdp_filters=item_id%3AMLB5585249416" target="_blank" rel="noopener">
+    <div class="thumb" data-emoji="📗"><img referrerpolicy="no-referrer" src="https://http2.mlstatic.com/D_NQ_NP_750349-MLA84674539888_052025-O.webp" alt="Fullmetal Alchemist Especial vol. 10"></div>
+    <div class="info"><h2>Fullmetal Alchemist Especial Vol. 10</h2><p>Hiromu Arakawa · Editora JBC · capa mole</p><span class="loja ml">Mercado Livre</span></div>
+    <span class="seta">›</span></a></li>
+
+  <li><a href="https://panini.com.br/dc-comics/universo-batman/batman-colheita-maldita" target="_blank" rel="noopener">
+    <div class="thumb" data-emoji="🦇"><img referrerpolicy="no-referrer" src="https://d14d9vp3wdof84.cloudfront.net/image/589816272436/image_eom9q0kid968592uqqh7bjva1l/-S265-FWEBP" alt="Batman: Colheita Maldita"></div>
+    <div class="info"><h2>Batman: Colheita Maldita</h2><p>DC Comics · Universo Batman · R$ 34,90</p><span class="loja panini">Panini</span></div>
+    <span class="seta">›</span></a></li>
+
+  <li><a href="https://www.mercadolivre.com.br/luminaria-de-mesa-astronauta-abajur-quarto-projetor-galaxia-espacial-estrelas-nebulosa-led-controle-remoto-luz-noturna-teto-parede-decoracao-infantil-luz-teto-rezzet/p/MLB79943341?pdp_filters=item_id%3AMLB5295396597" target="_blank" rel="noopener">
+    <div class="thumb" data-emoji="👨‍🚀"><img referrerpolicy="no-referrer" src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-lu8wybduj5p014" alt="Luminária astronauta"></div>
+    <div class="info"><h2>Luminária Astronauta – Projetor de Galáxia</h2><p>LED com controle remoto, projeta estrelas e nebulosa · Rezzet</p><span class="loja ml">Mercado Livre</span></div>
+    <span class="seta">›</span></a></li>
+
+  <li><a href="https://shopee.com.br/product/668510110/58263877367" target="_blank" rel="noopener">
+    <div class="thumb" data-emoji="🦇"><img referrerpolicy="no-referrer" src="https://down-br.img.susercontent.com/file/br-11134207-81z1k-mg07b2xlf5s419" alt="Keycap Batman"></div>
+    <div class="info"><h2>Keycap Batman – Teclado Mecânico Cherry MX</h2><p>Keycap artisan impressa em 3D, várias cores</p><span class="loja shopee">Shopee</span></div>
+    <span class="seta">›</span></a></li>
+
+  <li><a href="https://www.amazon.com.br/One-Piece-Vol-Eiichiro-Oda/dp/6525923778" target="_blank" rel="noopener">
+    <div class="thumb" data-emoji="🏴‍☠️"><img referrerpolicy="no-referrer" src="https://http2.mlstatic.com/D_NQ_NP_762395-MLU77761062847_072024-O.webp" alt="One Piece"></div>
+    <div class="info"><h2>One Piece 3 em 1 – Vol. 19</h2><p>Eiichiro Oda · Panini</p><span class="loja amazon">Amazon</span></div>
+    <span class="seta">›</span></a></li>
+</ul>
+
+<script>
+  // Mostra um ícone quando não há imagem ou ela não carrega
+  document.querySelectorAll('.thumb').forEach(t => {
+    const img = t.querySelector('img');
+    const fallback = () => { t.textContent = t.dataset.emoji; };
+    if (!img.getAttribute('src')) return fallback();
+    img.addEventListener('error', fallback);
+    if (img.complete && img.naturalWidth <= 1) fallback();
+  });
+</script>
+</body>
+</html>
